@@ -1,6 +1,6 @@
 # CO4 Assignment 4B - Algorithm Engineering
 
-Student: Hitesh C (192524005)
+Student: Jagan G (192421039)
 
 ## Contents
 - `Source_Code/Task_1` through `Task_6`: standalone programs, captured execution logs, and output images.
